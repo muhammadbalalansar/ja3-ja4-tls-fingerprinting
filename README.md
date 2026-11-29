@@ -43,7 +43,7 @@ This is not a stub. The tool fingerprints real captures, decrypts real QUIC, mat
 - Decrypts QUIC Initial packets to read the ClientHello inside, deriving the client initial keys from the packet's own Destination Connection ID per RFC 9001 (QUIC v1) and RFC 9369 (QUIC v2), with no server-side secret
 - Reassembles CRYPTO frames across packets, so a QUIC ClientHello spread over several initials still yields a `q`-transport JA*
 
-**Intelligence**
+**Intelligence**      
 - A bundled SQLite database seeded from three vendored feeds with no network call: abuse.ch SSLBL, the Salesforce `osx-nix` JA3 list, and a small curated C2 set (**271 fingerprints**)
 - An optional install-time pull of ja4db.com, validated record by record on the way in
 - Exact lookups plus JA4 fuzzy matching on capability-and-cipherpher prefix, scored into a verdict with a threat score and a confidence 
