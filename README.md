@@ -45,7 +45,7 @@ This is not a stub. The tool fingerprints real captures, decrypts real QUIC, mat
 
 **Intelligence**      
 - A bundled SQLite database seeded from three vendored feeds with no network call: abuse.ch SSLBL, the Salesforce `osx-nix` JA3 list, and a small curated C2 set (**271 fingerprints**)
-- An optional install-time pull of ja4db.com, validated record by record on the way in
+- An optional install-time pull of ja4db.com, validated record by record on the way in   
 - Exact lookups plus JA4 fuzzy matching on capability-and-cipherpher prefix, scored into a verdict with a threat score and a confidence 
 
 **Detection**
