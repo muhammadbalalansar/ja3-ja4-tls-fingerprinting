@@ -147,7 +147,7 @@ The benchmarks replay vendored captures frame by frame through the whole pipelin
 ## Run in Docker :
 
 No Rust toolchain on the host? The dashboard runs entirely in containers.
-
+     
 ```bash
 just up                          # production stack: built dashboard + backend
 just dev-up                      # development stack: vite hot reload
