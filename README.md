@@ -26,7 +26,7 @@ This project builds the whole sensor around that idea, in a language where a par
 
 This is not a stub. The tool fingerprints real captures, decrypts real QUIC, matches against real public threat feeds, and raises real alerts, and every capability below is exercised by a known-answer test against a published vector, an integration test against a vendored capture, and a run of the actual `tlsfp` binary.
 
-**Fingerprints**
+**Fingerprints**    
 - **JA3 / JA3S** (MD5 of the ClientHello / ServerHello field list), kept because public malware feeds still speak JA3 and because watching it collapse next to JA4 is the clearest way to see why JA4 exists
 - **JA4 / JA4S** (the FoxIO TLS client and server fingerprint, sorted cipher and extension lists), the headline fingerprint, stable under extension shuffling
 - **JA4H** the HTTP client fingerprint, from a cleartext request's method, version, header order, cookies, and accept-language
