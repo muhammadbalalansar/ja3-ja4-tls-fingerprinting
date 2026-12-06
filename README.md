@@ -58,7 +58,7 @@ See [`learn/CONFORMANCE.md`](learn/CONFORMANCE.md) for the exact published vecto
 ## Quick Start:
 
 ```bash
-curl -fsSL https://angelamos.com/tlsfp/install.sh | bash
+curl -fsSL https://angelamos.com/tlsfp/install.sh | bash    
 ```
 
 The installer builds the release binary, puts `tlsfp` on your PATH, and seeds the intelligence database. Pass `--live` to also grant the raw-socket capabilities that live capture needs. Then point it at a capture:
