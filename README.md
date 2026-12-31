@@ -34,7 +34,7 @@ This is not a stub. The tool fingerprints real captures, decrypts real QUIC, mat
 - **JA4T / JA4TS** the TCP-stack fingerprint, from the SYN's window size, options, MSS, and window scale, which catches a tool wearing a browser's TLS clothing while its OS speaks with a different TCP accent
 - GREASE values stripped from every list, so the deliberate noise a modern client inserts never changes its fingerprint
             
-**Capture**
+**Capture**   
 - Reads `pcap` and `pcapng` files, and captures live from an interface through `libpcap` with the raw-socket capabilities dropped to exactly the two the kernel needs
 - A reassembly layer rebuilds each direction of each TCP conversation, surviving reordering, retransmission, and overlap, so a ClientHello split across segments still fingerprints
 - Bounded by construction: a flow cap, an idle timeout, and per-stream byte ceilings keep an adversarial capture from turning the flow table into a memory bomb
