@@ -100,7 +100,7 @@ This project ships a full teaching track. Read it in order, or jump to what you 
 | [`learn/CONFORMANCE.md`](learn/CONFORMANCE.md) | The published vector each fingerprint is pinned to, and every deliberate scope boundary |
 | [`learn/04-CHALLENGES.md`](learn/04-CHALLENGES.md) | Extension ideas from beginner to expert |
 
-## Architecture
+## Architecture   
 
 Three crates, in a strict dependency line. The engine knows nothing about databases or networks; the intelligence store knows nothing about capture; the  binary wires them together.
 
